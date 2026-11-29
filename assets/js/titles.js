@@ -152,7 +152,7 @@ window.LNL_TITLES = [
     cover: 'NVFC-cover.webp',
     shots: ['NVFC-screenshot1.webp', 'NVFC-screenshot2.webp', 'NVFC-screenshot3.webp', 'NVFC-screenshot4.webp'],
     row: 'browser',
-    primary: { label: 'Play now', url: 'https://nonnavs-food-crimes.vercel.app/' },
+    primary: { label: 'Play now', url: 'https://nonna-vs-food-crimes.pages.dev/' },
     secondary: [
       { label: 'Play on itch.io', url: 'https://laternightlab.itch.io/nonna-vs-food-crimines' }
     ],
@@ -244,7 +244,7 @@ window.LNL_TITLES = [
     cover: null,
     shots: ['SRR-screenshot1.webp', 'SRR-screenshot2.webp', 'SRR-screenshot3.webp'],
     row: 'browser',
-    primary: { label: 'Play now', url: 'https://santa-is-running.vercel.app/' },
+    primary: { label: 'Play now', url: 'https://santa-is-running.pages.dev/' },
     secondary: [
       { label: 'Get it on Microsoft Store', url: 'https://apps.microsoft.com/detail/9MTFKC2QBFC2' }
     ],
