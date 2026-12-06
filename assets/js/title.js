@@ -170,7 +170,14 @@
     var pb = platformBadges(t);
     if (pb) id.appendChild(pb);
     copy.appendChild(id);
-    copy.appendChild(el('h1', 't-name', { id: 't-name' }, t.name));
+    var h1 = el('h1', 't-name', { id: 't-name' }, t.logo ? null : t.name);
+    if (t.logo) {
+      h1.className = 't-name t-name--logo';
+      var lg = el('img', 't-logo', { src: src(t.logo), alt: t.name, width: t.logoSize && t.logoSize[0], height: t.logoSize && t.logoSize[1], decoding: 'async' });
+      lg.addEventListener('error', function () { h1.className = 't-name'; h1.textContent = t.name; });
+      h1.appendChild(lg);
+    }
+    copy.appendChild(h1);
     copy.appendChild(el('p', 't-tagline', null, t.tagline));
     copy.appendChild(ctaGroup(t, true));
     if (t.primary.live === false && t.primary.note) copy.appendChild(el('p', 't-cta-note', null, t.primary.note));

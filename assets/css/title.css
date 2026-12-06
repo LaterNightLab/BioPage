@@ -221,3 +221,6 @@ kbd {
   .device, .t-feature, .t-shot { transform: none; transition: none; }
   .shot, .shot-img { transition: none !important; }
 }
+
+.t-name--logo { text-shadow: none; line-height: 0; }
+.t-logo { display: block; width: min(100%, 440px); height: auto; filter: drop-shadow(0 10px 30px color-mix(in srgb, var(--accent) 30%, transparent)); }

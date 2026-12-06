@@ -16,6 +16,8 @@
      checksums   [{ label, value }]
      credits     [{ name, role, bio, quote? }]
      privacy     { label, url } (local page)
+     logo        'assets/logos/<slug>.webp' (transparent title logo; used instead of the plain-text title in the game page hero. Not used in the home carousel: covers may already contain the logo)
+     logoSize    [width, height] of that logo in px
      hidden      true = not listed on the home (carousel, rows, noscript lists) nor in "More titles"; the page still works by URL
    primary.live === false: the store page is not published yet; the CTA renders disabled
    with primary.soonLabel and primary.note, but the URL is kept here. */
@@ -149,6 +151,8 @@ window.LNL_TITLES = [
     tagline: 'Defend the kitchen against hordes of culinary abominations in a juicy 2D action roguelite.',
     accent: '#e8472f',
     icon: 'NVFC-icon.webp',
+    logo: 'assets/logos/nonna-vs-food-crimes.webp',
+    logoSize: [1024, 598],
     cover: 'NVFC-cover.webp',
     shots: ['NVFC-screenshot1.webp', 'NVFC-screenshot2.webp', 'NVFC-screenshot3.webp', 'NVFC-screenshot4.webp'],
     row: 'browser',
