@@ -307,7 +307,7 @@
   }
 
   function buildNotes(t) {
-    if (!list(t.notes).length && !list(t.checksums).length && !t.privacy) return null;
+    if (!list(t.notes).length && !list(t.checksums).length && !(Array.isArray(t.privacy) ? t.privacy.length : t.privacy)) return null;
     var s = block('Good to know', 't-notes');
     if (list(t.notes).length) {
       var ul = el('ul', 't-note-list');
@@ -324,9 +324,14 @@
       });
       s.appendChild(dl);
     }
-    if (t.privacy) {
+    var plinks = list(Array.isArray(t.privacy) ? t.privacy : (t.privacy ? [t.privacy] : []));
+    if (plinks.length) {
       var p = el('p', 't-privacy');
-      p.appendChild(el('a', null, { href: t.privacy.url }, t.privacy.label));
+      plinks.forEach(function (l, i) {
+        if (i) p.appendChild(document.createTextNode(' · '));
+        var ext = isExternal(l.url);
+        p.appendChild(el('a', null, { href: l.url, target: ext ? '_blank' : null, rel: ext ? 'noopener' : null }, l.label));
+      });
       s.appendChild(p);
     }
     return s;

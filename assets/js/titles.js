@@ -15,7 +15,7 @@
      notes       string[] requirements / install / release notes
      checksums   [{ label, value }]
      credits     [{ name, role, bio, quote? }]
-     privacy     { label, url } (local page)
+     privacy     { label, url } or an array of them (local page or external https URL)
      logo        'assets/logos/<slug>.webp' (transparent title logo; used instead of the plain-text title in the game page hero. Not used in the home carousel: covers may already contain the logo)
      logoSize    [width, height] of that logo in px
      hidden      true = not listed on the home (carousel, rows, noscript lists) nor in "More titles"; the page still works by URL
@@ -200,7 +200,10 @@ window.LNL_TITLES = [
       heading: 'Pineapple on Pizza Must Be Stopped.',
       text: 'Grab your rolling pin and help Nonna restore honor to Italian cuisine. Play directly in your browser with zero installs!'
     },
-    privacy: { label: 'Privacy policy', url: 'privacy-nonna-vs-food-crimes.html' }
+    privacy: [
+      { label: 'Privacy policy (web version)', url: 'https://nonna-vs-food-crimes.pages.dev/legal/privacy.html?lang=en' },
+      { label: 'Privacy policy (Windows / Store version)', url: 'privacy-nonna-vs-food-crimes.html' }
+    ]
   },
   {
     slug: 'ballers21',
@@ -240,7 +243,7 @@ window.LNL_TITLES = [
   },
   {
     slug: 'santa-rooftop-rush',
-    name: 'Santa Rooftop Rush',
+    name: 'Santa Is Running',
     kind: 'game',
     tagline: 'One night. Ten chimneys. Before dawn. A free 3D lane runner: play in your browser or on Windows PC.',
     accent: '#3ccf7a',
@@ -263,7 +266,7 @@ window.LNL_TITLES = [
     ],
     aboutHeading: 'The Longest Night',
     about: [
-      'It\'s 23:00 on Christmas Eve and the whole city is asleep. Santa Rooftop Rush is a third-person 3D lane runner across snow-covered rooftops: Santa sprints forward on his own, and it\'s up to you to dodge, jump, slide and fling presents down every chimney before the sun comes up.',
+      'It\'s 23:00 on Christmas Eve and the whole city is asleep. Santa Is Running is a third-person 3D lane runner across snow-covered rooftops: Santa sprints forward on his own, and it\'s up to you to dodge, jump, slide and fling presents down every chimney before the sun comes up.',
       'The clock is the real enemy: dawn breaks at 06:00. Fall off the roofs or let the sun rise before the finish line, and the night\'s mission is lost.'
     ],
     features: [
@@ -302,7 +305,8 @@ window.LNL_TITLES = [
     notes: [
       'Free, no in-app purchases, no personal data collected. Rated PEGI 3 / USK 0.',
       'Published by LaterNightLab · Play in your browser or on Windows 10/11.'
-    ]
+    ],
+    privacy: { label: 'Privacy policy', url: 'https://santa-is-running.pages.dev/privacy.html' }
   },
   {
     slug: 'sync-or-sink',
