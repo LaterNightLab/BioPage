@@ -30,8 +30,8 @@ for (const t of Array.isArray(titles) ? titles : []) {
   const id = `title "${t.slug}"`;
   if (!exists(`${t.slug}.html`)) fail(`${id}: ${t.slug}.html missing`);
   if (!/^#[0-9a-fA-F]{6}$/.test(t.accent || '')) fail(`${id}: accent is not #rrggbb`);
-  if (!['browser', 'download', 'app'].includes(t.row)) fail(`${id}: bad row "${t.row}"`);
-  const imgs = [t.icon, t.cover, t.logo, ...(t.shots || [])].filter((x) => x != null);
+  if (exists(`${t.slug}.html`) && !fs.readFileSync(path.join(root, `${t.slug}.html`), 'utf8').includes(`data-theme="${t.theme}"`)) fail(`${id}: page data-theme is not "${t.theme}"`);
+  const imgs = [t.icon, t.cover, t.logo, t.scene, t.sceneSmall, ...(t.shots || [])].filter((x) => x != null);
   for (const img of imgs) if (!exists(img)) fail(`${id}: image missing: ${img}`);
   if (!t.primary || !/^https:\/\/\S+/.test(t.primary.url || '')) fail(`${id}: primary.url empty or not https`);
   for (const c of t.secondary || []) if (!/^https:\/\/\S+/.test(c.url || '')) fail(`${id}: secondary url not https: ${c.label}`);

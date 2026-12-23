@@ -1,30 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="court">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ballers21 - Later Night Lab</title>
-  <meta name="description" content="Ballers21: the scorekeeper app for playground 21. Individual or team mode, live leaderboard, timer and match point alerts. No login, no setup.">
+  <meta name="description" content="You play 21. It keeps the score. Free, no login, nothing to install.">
+  <meta name="theme-color" content="#0f0d0d">
+  <meta property="og:title" content="Ballers21">
+  <meta property="og:description" content="You play 21. It keeps the score. Free, no login, nothing to install.">
+  <meta property="og:image" content="https://laternightlab.github.io/BioPage/B21%20Scrennshot1.webp">
   <link rel="icon" href="assets/svg/logo-mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700&family=Barlow+Condensed:ital,wght@1,700;1,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
-  <link rel="stylesheet" href="assets/css/title.css">
+  <link rel="stylesheet" href="assets/css/game.css">
   <script src="assets/js/titles.js" defer></script>
   <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/fx.js" defer></script>
   <script src="assets/js/store.js" defer></script>
+  <script src="assets/js/toys.js" defer></script>
   <script src="assets/js/title.js" defer></script>
 </head>
 <body>
-  <div class="sky" aria-hidden="true"><div class="stars stars-1"></div><div class="stars stars-2"></div><div class="stars stars-3"></div></div>
-
   <header class="nav">
     <a class="nav-brand" href="index.html" aria-label="Later Night Lab"><img src="LNL%20icon.webp" alt="" width="44" height="44"><span>Later Night Lab</span></a>
     <nav aria-label="Main">
       <ul class="nav-links">
         <li><a href="index.html#rows">Games</a></li>
-        <li><a href="index.html#story">Story</a></li>
         <li><a href="https://laternightlab.itch.io/" target="_blank" rel="noopener">itch.io</a></li>
       </ul>
     </nav>
@@ -32,40 +35,21 @@
 
   <main id="title-root" data-slug="ballers21">
     <noscript>
-      <div class="t-noscript">
-        <h1 class="t-name">Ballers21</h1>
-        <p class="t-tagline">The scorekeeper app for playground 21: squads, live ranking, tension when someone is close.</p>
-        <div class="t-cta">
-          <a class="btn btn-primary" href="https://baller21.vercel.app/" target="_blank" rel="noopener">Play now</a>
+      <section class="g-hero g-hero--plain"><div class="g-copy">
+        <h1 class="g-name">Ballers21</h1>
+        <p class="g-tagline">You play 21. It keeps the score.</p>
+        <div class="g-cta">
+        <a class="btn btn-primary" href="https://baller21.vercel.app/" target="_blank" rel="noopener">Open the app</a>
         </div>
-      </div>
+      </div></section>
     </noscript>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <img src="assets/svg/logo-mark.svg" alt="" width="56" height="56">
-        <p class="footer-name">Later Night Lab</p>
-        <p class="footer-tag">Creating in the late night hours what the day hasn't seen.</p>
-      </div>
-      <nav class="footer-group" aria-label="Find us">
-        <h2>Find us</h2>
-        <ul>
-          <li><a href="https://laternightlab.itch.io/" target="_blank" rel="noopener">itch.io</a></li>
-        </ul>
-      </nav>
-      <nav class="footer-group" aria-label="Legal">
-        <h2>Legal</h2>
-        <ul>
-          <li><a href="privacy.html">Privacy &ndash; Solitaire Pulse</a></li>
-          <li><a href="privacy-nonna-vs-food-crimes.html">Privacy &ndash; Nonna vs Food Crimes (Windows / Store)</a></li>
-          <li><a href="https://nonna-vs-food-crimes.pages.dev/legal/privacy.html?lang=en" target="_blank" rel="noopener">Privacy &ndash; Nonna vs Food Crimes (web)</a></li>
-          <li><a href="https://santa-is-running.pages.dev/privacy.html" target="_blank" rel="noopener">Privacy &ndash; Santa Is Running</a></li>
-        </ul>
-      </nav>
-    </div>
-    <p class="footer-copy">&copy; 2026 LATERNIGHTLAB &mdash; A project by MrGamer92</p>
+  <footer class="g-footer">
+    <p>&copy; 2026 Later Night Lab, a project by MrGamer92</p>
+    <ul>
+      <li><a href="index.html">All games</a></li>
+    </ul>
   </footer>
 </body>
 </html>
